@@ -3,8 +3,8 @@ Welcome to the opensource-platform wiki!
 ![image](https://user-images.githubusercontent.com/93763065/211138959-c709bd07-9d78-4def-be3c-f00fe92557c6.png)
 
 # オープンソースプラットフォームとは
-opensource-platformは、長岡技術科学大学木村研究室が開発・提供しているレスキュー対応ロボットのためのプラットフォームです。<br>
-本プラットフォームはすべてのハードウェアがオープンソースハードウェアとして公開されています。
+opensource-platformは、長岡技術科学大学木村研究室が開発・提供している災害対応ロボット用のプラットフォームです。<br>
+本プラットフォームはすべてのハードウェアがオープンソースハードウェアとして公開されています。<br>
 
 # 3Dモデルビューア
 Autodesk Viewerを使用して、ブラウザ上で3Dモデルを閲覧・操作することができます。<br>
