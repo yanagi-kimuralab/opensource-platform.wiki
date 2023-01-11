@@ -36,7 +36,7 @@ Estlcam<br>
 メール：stn.kimuralab@gmail.com
 
 # ライセンス
-opensource-platform is licensed under the Creative Commons Attribution-ShareAlike 4.0 International License.
+opensource-platform is licensed under the Creative Commons Attribution-ShareAlike 4.0 International License.<br>
 
-CADのライセンス問題があるため、商用の場合は各自、SOLIDWORKSにお問い合わせお願いします。
+CADのライセンス問題があるため、SOLIDWORKSデータの提供については別途お問い合わせ願います。<br>
 
